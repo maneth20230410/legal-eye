@@ -1,0 +1,461 @@
+/* src/styles/components/card.css */
+/* Card component styles */
+
+/* Base Card */
+.card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Card Header */
+.card-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+  background-color: var(--lighter-bg);
+}
+
+.card-header h3 {
+  margin: 0;
+  color: var(--primary-color);
+}
+
+/* Card Body */
+.card-body {
+  padding: 1.5rem;
+}
+
+/* Card Footer */
+.card-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--border-light);
+  background-color: var(--lighter-bg);
+}
+
+/* Card Title */
+.card-title {
+  font-size: var(--font-xl);
+  font-weight: var(--font-semibold);
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+/* Card Subtitle */
+.card-subtitle {
+  font-size: var(--font-md);
+  color: var(--light-text);
+  margin-bottom: 1rem;
+}
+
+/* Card Text */
+.card-text {
+  color: var(--dark-text);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* Lawyer Card Specific */
+.lawyer-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all var(--transition-normal);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.lawyer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.lawyer-card-header {
+  position: relative;
+  padding: 2rem;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  text-align: center;
+}
+
+.lawyer-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-full);
+  border: 4px solid var(--white);
+  margin: 0 auto;
+  display: block;
+  object-fit: cover;
+  box-shadow: var(--shadow-md);
+}
+
+.lawyer-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: var(--accent-color);
+  color: var(--white);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: var(--font-xs);
+  font-weight: var(--font-medium);
+  box-shadow: var(--shadow-sm);
+}
+
+.lawyer-card-body {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.lawyer-name {
+  font-size: var(--font-xl);
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+  text-align: center;
+  font-weight: var(--font-semibold);
+}
+
+.lawyer-specialization,
+.lawyer-location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--light-text);
+  font-size: var(--font-sm);
+}
+
+.lawyer-specialization .icon,
+.lawyer-location .icon {
+  color: var(--secondary-color);
+}
+
+.lawyer-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  justify-content: center;
+}
+
+.star-icon {
+  color: #f39c12;
+  font-size: 1rem;
+}
+
+.rating-value {
+  font-weight: var(--font-semibold);
+  color: var(--dark-text);
+}
+
+.review-count {
+  color: var(--light-text);
+  font-size: var(--font-sm);
+}
+
+.lawyer-fee {
+  text-align: center;
+  padding-top: 1rem;
+  margin-top: auto;
+  border-top: 1px solid var(--border-light);
+}
+
+.fee-label {
+  color: var(--light-text);
+  font-size: var(--font-sm);
+}
+
+.fee-amount {
+  display: block;
+  font-size: var(--font-xl);
+  font-weight: var(--font-semibold);
+  color: var(--secondary-color);
+  margin-top: 0.25rem;
+}
+
+.lawyer-card-footer {
+  padding: 1rem 1.5rem;
+  background: var(--light-bg);
+}
+
+/* Legal Info Card */
+.legal-info-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  transition: all var(--transition-normal);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.legal-info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-category {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: var(--secondary-color);
+  color: var(--white);
+  border-radius: 20px;
+  font-size: var(--font-xs);
+  margin-bottom: 1rem;
+  font-weight: var(--font-medium);
+}
+
+.card-title {
+  margin-bottom: 1rem;
+}
+
+.card-title a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-size: var(--font-lg);
+  font-weight: var(--font-semibold);
+  transition: color var(--transition-fast);
+}
+
+.card-title a:hover {
+  color: var(--secondary-color);
+}
+
+.card-summary {
+  color: var(--dark-text);
+  line-height: 1.6;
+  margin: 1rem 0;
+  flex: 1;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-light);
+  font-size: var(--font-sm);
+}
+
+.card-meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--light-text);
+  font-size: var(--font-sm);
+}
+
+.meta-item .icon {
+  font-size: var(--font-sm);
+}
+
+.card-date {
+  color: var(--light-text);
+  font-size: var(--font-sm);
+}
+
+/* Review Card */
+.review-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  margin-bottom: 1rem;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.reviewer-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.reviewer-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-full);
+  background: var(--secondary-color);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--font-semibold);
+  font-size: var(--font-lg);
+}
+
+.review-title {
+  font-size: var(--font-lg);
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+  font-weight: var(--font-semibold);
+}
+
+.review-comment {
+  line-height: 1.6;
+  color: var(--dark-text);
+  margin-bottom: 0;
+}
+
+/* Booking Card */
+.booking-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  margin-bottom: 1rem;
+}
+
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: var(--lighter-bg);
+}
+
+.booking-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: var(--font-semibold);
+  font-size: var(--font-sm);
+}
+
+.booking-id {
+  color: var(--light-text);
+  font-size: var(--font-sm);
+}
+
+.booking-body {
+  padding: 1.5rem;
+}
+
+.booking-footer {
+  padding: 1rem 1.5rem;
+  background: var(--lighter-bg);
+  text-align: right;
+}
+
+/* Stat Card */
+.stat-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all var(--transition-normal);
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--white);
+  flex-shrink: 0;
+}
+
+.stat-content h3 {
+  font-size: var(--font-3xl);
+  margin-bottom: 0.25rem;
+  color: var(--primary-color);
+  font-weight: var(--font-bold);
+}
+
+.stat-content p {
+  color: var(--light-text);
+  font-size: var(--font-sm);
+  margin: 0;
+}
+
+/* Action Card */
+.action-card {
+  background: var(--light-bg);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  text-decoration: none;
+  color: var(--dark-text);
+  transition: all var(--transition-normal);
+  display: block;
+}
+
+.action-card:hover {
+  background: var(--secondary-color);
+  color: var(--white);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.action-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--secondary-color);
+  transition: color var(--transition-normal);
+}
+
+.action-card:hover .action-icon {
+  color: var(--white);
+}
+
+.action-card h3 {
+  margin-bottom: 0.5rem;
+  color: inherit;
+}
+
+.action-card p {
+  font-size: var(--font-sm);
+  opacity: 0.8;
+  margin: 0;
+}
+
+/* Responsive Cards */
+@media screen and (max-width: 768px) {
+  .card-footer {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+
+  .card-meta {
+    width: 100%;
+  }
+
+  .stat-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}

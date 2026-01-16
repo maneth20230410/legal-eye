@@ -1,0 +1,524 @@
+/* Additional Component Styles */
+/* Calendar, Error Boundary, and other component-specific styles */
+
+/* ============================================
+   CALENDAR STYLES
+   ============================================ */
+
+.booking-calendar {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.calendar-header h2 {
+  margin: 0;
+  color: var(--primary-color);
+}
+
+.calendar-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.weekday {
+  text-align: center;
+  font-weight: var(--font-semibold);
+  color: var(--primary-color);
+  padding: 0.5rem;
+  font-size: var(--font-sm);
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
+.calendar-day {
+  aspect-ratio: 1;
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 0.5rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  position: relative;
+  overflow: hidden;
+}
+
+.calendar-day.empty {
+  border-color: transparent;
+  cursor: default;
+}
+
+.calendar-day:not(.empty):hover {
+  border-color: var(--secondary-color);
+  background-color: var(--lighter-bg);
+}
+
+.calendar-day.today {
+  background-color: var(--secondary-light);
+  border-color: var(--secondary-color);
+  color: var(--white);
+}
+
+.calendar-day.has-bookings {
+  background-color: #e8f8f5;
+  border-color: var(--success-color);
+}
+
+.day-number {
+  font-weight: var(--font-semibold);
+  margin-bottom: 0.25rem;
+  font-size: var(--font-sm);
+}
+
+.day-bookings {
+  font-size: var(--font-xs);
+  margin-top: 0.25rem;
+}
+
+.booking-count {
+  display: block;
+  color: var(--success-color);
+  font-weight: var(--font-medium);
+}
+
+.booking-preview {
+  position: absolute;
+  bottom: 0.25rem;
+  left: 0.25rem;
+  right: 0.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.125rem;
+}
+
+.booking-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: var(--font-xs);
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.status-dot.status-pending {
+  background-color: var(--warning-color);
+}
+
+.status-dot.status-confirmed {
+  background-color: var(--success-color);
+}
+
+.status-dot.status-completed {
+  background-color: var(--info-color);
+}
+
+.status-dot.status-cancelled {
+  background-color: var(--danger-color);
+}
+
+.booking-time {
+  font-size: var(--font-xs);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.calendar-legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--font-sm);
+}
+
+/* ============================================
+   ERROR BOUNDARY STYLES
+   ============================================ */
+
+.error-boundary {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: var(--light-bg);
+}
+
+.error-boundary-content {
+  background: var(--white);
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+  max-width: 600px;
+}
+
+.error-icon {
+  font-size: 5rem;
+  color: var(--warning-color);
+  margin-bottom: 1rem;
+}
+
+.error-boundary-content h1 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.error-boundary-content p {
+  color: var(--light-text);
+  margin-bottom: 2rem;
+}
+
+.error-details {
+  background: var(--lighter-bg);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  text-align: left;
+  margin: 1rem 0;
+  border: 1px solid var(--border-color);
+}
+
+.error-details summary {
+  cursor: pointer;
+  font-weight: var(--font-semibold);
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.error-details pre {
+  overflow-x: auto;
+  font-size: var(--font-sm);
+  color: var(--danger-color);
+  margin-top: 0.5rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.error-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* ============================================
+   NOT FOUND PAGE STYLES
+   ============================================ */
+
+.not-found-page {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: var(--light-bg);
+}
+
+.not-found-content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.not-found-icon {
+  font-size: 5rem;
+  color: var(--warning-color);
+  margin-bottom: 1rem;
+}
+
+.not-found-content h1 {
+  font-size: 6rem;
+  color: var(--secondary-color);
+  margin-bottom: 0;
+  line-height: 1;
+}
+
+.not-found-content h2 {
+  color: var(--primary-color);
+  margin: 1rem 0;
+}
+
+.not-found-content p {
+  color: var(--light-text);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.not-found-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ============================================
+   AVAILABILITY MANAGER STYLES
+   ============================================ */
+
+.availability-manager {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.availability-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.availability-header h2 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.availability-header p {
+  color: var(--light-text);
+  margin: 0;
+}
+
+.availability-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.availability-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.day-section {
+  background: var(--lighter-bg);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+}
+
+.day-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.day-header h3 {
+  margin: 0;
+  color: var(--primary-color);
+  text-transform: capitalize;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: var(--secondary-color);
+  cursor: pointer;
+  font-size: var(--font-sm);
+  text-decoration: underline;
+  padding: 0;
+}
+
+.btn-link:hover {
+  color: var(--secondary-dark);
+}
+
+.time-slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.75rem;
+}
+
+.time-slot {
+  display: block;
+  cursor: pointer;
+}
+
+.time-slot input {
+  display: none;
+}
+
+.time-slot span {
+  display: block;
+  padding: 0.75rem;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  text-align: center;
+  transition: all var(--transition-fast);
+  background: var(--white);
+}
+
+.time-slot:hover span {
+  border-color: var(--secondary-color);
+}
+
+.time-slot span.selected {
+  background: var(--secondary-color);
+  color: var(--white);
+  border-color: var(--secondary-color);
+  font-weight: var(--font-medium);
+}
+
+.availability-footer {
+  margin-top: 2rem;
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.btn-large {
+  padding: 1rem 3rem;
+  font-size: var(--font-lg);
+}
+
+/* ============================================
+   PROFILE STYLES
+   ============================================ */
+
+.profile-value {
+  background: var(--lighter-bg);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  color: var(--dark-text);
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.btn-group {
+  display: flex;
+  gap: 1rem;
+}
+
+/* ============================================
+   PAGE HERO STYLES
+   ============================================ */
+
+.page-hero {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: var(--white);
+  padding: 4rem 2rem;
+  text-align: center;
+  border-radius: var(--radius-lg);
+  margin-bottom: 3rem;
+}
+
+.page-hero h1 {
+  color: var(--white);
+  font-size: var(--font-4xl);
+  margin-bottom: 1rem;
+}
+
+.page-hero p {
+  font-size: var(--font-lg);
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* ============================================
+   INFO FEATURES STYLES
+   ============================================ */
+
+.info-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.info-feature {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.info-feature .feature-icon {
+  font-size: 3rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.info-feature h3 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.info-feature p {
+  color: var(--light-text);
+  margin: 0;
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================ */
+
+@media screen and (max-width: 768px) {
+  .calendar-days {
+    gap: 0.25rem;
+  }
+
+  .calendar-day {
+    padding: 0.25rem;
+    font-size: var(--font-xs);
+  }
+
+  .calendar-legend {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .day-section {
+    padding: 1rem;
+  }
+
+  .time-slots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .availability-actions {
+    flex-direction: column;
+  }
+
+  .info-features {
+    grid-template-columns: 1fr;
+  }
+
+  .page-hero {
+    padding: 2rem 1rem;
+  }
+
+  .page-hero h1 {
+    font-size: var(--font-2xl);
+  }
+}
